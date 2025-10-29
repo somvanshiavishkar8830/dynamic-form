@@ -1,0 +1,68 @@
+body{
+    background-color: black;
+    color: white;
+}
+form{
+   background-color: #008000;
+    width: 31rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+}
+#main{
+    margin-left: 100px;
+}
+form button{
+   color: white;
+    background-color: blue;
+}
+h1{
+    margin-left: 240px;
+}
+ /* div 2 css  */
+.deatial {
+    width: 300px;
+    margin: -205px auto;
+    padding: 32px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+   color: white;
+    margin-right: 182px;
+    font-family: Arial, sans-serif;
+}
+
+.deatial h3 {
+  text-align: center;
+  margin-bottom: 15px;
+ 
+}
+
+.deatial p {
+  margin: 8px 0;
+  font-size: 14px;
+
+}
+
+.deatial span {
+  font-weight: bold;
+  
+}
+.deatial p{
+  /* background-color:yellow; */
+  display: inline-block;
+  height: 20px;
+  width: 100%;
+
+}
+.deatial div{
+    display: flex;
+    align-items: center;
+   
+}
+#Deatial_name{
+    margin-left: 30px;
+}
+#Deatial_Email{
+    margin-left: 30px;
+}
+ 

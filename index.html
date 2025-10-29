@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration From</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1>Registration From</h1>
+    <div id="main">
+   <form action="mailto:somvanshiavishkar6@gmail.com?subject=Form%20Submission" method="post" enctype="text/plain">
+
+        <label for="username">Username:- </label>
+        <input type="text" id="user" name="username" required />
+        <br />
+
+        <label for="username">Email:- &nbsp; &nbsp; </label>
+        <input type="email" id="email" name="email" required />
+        <br /> 
+
+        <label for="Password">Password:- </label>
+        <input type="password" id="pass" name="pass" required />
+        <br />
+        <button id="submit">submit</button>
+      </form>
+    </div>
+
+    <!-- in deatial -->
+    <div class="deatial">
+      <h3>Deatial</h3>
+
+      <div>
+        <span>Name:-</span>
+        <p id="Deatial_name"></p>
+      </div>
+
+      <div>
+        <span>Email:-</span>
+        <p id="Deatial_Email"></p>
+      </div>
+      <div>
+        <span>password:-</span>
+        <p id="Deatial_Password"></p>
+      </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
